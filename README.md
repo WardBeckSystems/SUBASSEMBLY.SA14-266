@@ -12,7 +12,7 @@ Ward-Beck Systems sub-assembly SA14-266. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-266 - AP93001`
+- [14-266 - AP93001](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-266%20-%20AP93001/)
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
